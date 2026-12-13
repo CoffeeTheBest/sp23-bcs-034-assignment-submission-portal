@@ -55,10 +55,10 @@ function buildReport(jestData) {
   const overallStatus = (failed === 0 && total > 0 && jestData?.success) ? 'PASSED' : 'FAILED';
 
   return {
-    repository: process.env.GITHUB_REPOSITORY || 'local/assignment-submission-portal',
-    branch: process.env.GITHUB_REF_NAME || 'main',
-    commitSha: process.env.GITHUB_SHA || 'local-dev-commit',
-    pipelineRunId: process.env.GITHUB_RUN_ID || `local-run-${Date.now()}`,
+    repository: process.env.GITHUB_REPOSITORY || process.env.JOB_NAME || 'local/assignment-submission-portal',
+    branch: process.env.GITHUB_REF_NAME || process.env.GIT_BRANCH || 'main',
+    commitSha: process.env.GITHUB_SHA || process.env.GIT_COMMIT || 'local-dev-commit',
+    pipelineRunId: process.env.GITHUB_RUN_ID || process.env.BUILD_NUMBER || `local-run-${Date.now()}`,
     executionTimestamp: new Date().toISOString(),
     overallStatus,
     summary: {
