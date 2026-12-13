@@ -1,3 +1,3 @@
 NAME                              CPU %     MEM USAGE / LIMIT
-sp23-bcs-034-jenkins-controller   66.64%    561.8MiB / 2GiB
-sp23-bcs-034-jenkins-agent        0.57%     105.9MiB / 1GiB
+sp23-bcs-034-jenkins-controller   0.60%     740.8MiB / 2GiB
+sp23-bcs-034-jenkins-agent        0.61%     203.7MiB / 1GiB
