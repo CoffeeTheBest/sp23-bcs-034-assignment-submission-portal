@@ -28,7 +28,7 @@ services:
     volumes:
       - sp23-bcs-034-agent-workspace:/home/jenkins/agent
     extra_hosts:
-      - "host.docker.internal:host-gateway"
+      - "host.docker.internal:127.0.0.1"
     cpus: 1.5
     mem_limit: 1g
     mem_reservation: 256m
