@@ -1,9 +1,9 @@
 {
-  "repository": "local/assignment-submission-portal",
-  "branch": "main",
-  "commitSha": "local-dev-commit",
-  "pipelineRunId": "local-run-1797183769855",
-  "executionTimestamp": "2026-12-13T17:42:49.855Z",
+  "repository": "sp23-bcs-034/assignment-submission-portal",
+  "branch": "origin/main",
+  "commitSha": "0b125ca795ebddf0301209b178bd7aaea57b3f0a",
+  "pipelineRunId": "5",
+  "executionTimestamp": "2026-12-13T18:10:41.077Z",
   "overallStatus": "PASSED",
   "summary": {
     "total": 8,
@@ -15,49 +15,49 @@
       "name": "Assignment Submission Portal Tests Complete details and a valid submission URL: The submission is saved and appears in the submission list",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 38
+      "durationMs": 67
     },
     {
       "name": "Assignment Submission Portal Tests Missing registration number: The submission is rejected with a validation message",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 5
+      "durationMs": 12
     },
     {
       "name": "Assignment Submission Portal Tests Invalid submission URL: The submission is rejected and is not saved",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 3
+      "durationMs": 14
     },
     {
       "name": "Assignment Submission Portal Tests Missing student name or assignment title is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 1
+      "durationMs": 20
     },
     {
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Malformed registration number format is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 2
+      "durationMs": 14
     },
     {
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Invalid student name containing digits or symbols is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 2
+      "durationMs": 10
     },
     {
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Assignment title with insufficient characters is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 2
+      "durationMs": 7
     },
     {
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Submission URL with spaces or missing domain is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 2
+      "durationMs": 4
     }
   ]
 }
