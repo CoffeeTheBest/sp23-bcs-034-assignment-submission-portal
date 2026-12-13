@@ -1,9 +1,9 @@
 {
   "repository": "sp23-bcs-034/assignment-submission-portal",
   "branch": "origin/main",
-  "commitSha": "2979e03",
-  "pipelineRunId": "8",
-  "executionTimestamp": "2026-12-13T18:42:34.802Z",
+  "commitSha": "e6c36a4750bea54ae1082237b6b2cdad8e9c3be2",
+  "pipelineRunId": "9",
+  "executionTimestamp": "2026-12-13T18:44:34.717Z",
   "overallStatus": "PASSED",
   "summary": {
     "total": 8,
@@ -15,25 +15,25 @@
       "name": "Assignment Submission Portal Tests Complete details and a valid submission URL: The submission is saved and appears in the submission list",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 66
+      "durationMs": 53
     },
     {
       "name": "Assignment Submission Portal Tests Missing registration number: The submission is rejected with a validation message",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 9
+      "durationMs": 10
     },
     {
       "name": "Assignment Submission Portal Tests Invalid submission URL: The submission is rejected and is not saved",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 8
+      "durationMs": 16
     },
     {
       "name": "Assignment Submission Portal Tests Missing student name or assignment title is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 6
+      "durationMs": 4
     },
     {
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Malformed registration number format is rejected",
@@ -45,7 +45,7 @@
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Invalid student name containing digits or symbols is rejected",
       "result": "passed",
       "failureMessage": null,
-      "durationMs": 3
+      "durationMs": 4
     },
     {
       "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Assignment title with insufficient characters is rejected",
