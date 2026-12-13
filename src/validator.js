@@ -95,7 +95,10 @@ function validateSubmission(payload) {
   }
 
   // 2. Registration Number Validation
-  if (regNo && typeof regNo === 'string' && regNo.trim() && !isValidRegNo(regNo)) {
+  if (!regNo || typeof regNo !== 'string' || !regNo.trim()) {
+    errors.push('Registration number is required.');
+    fieldErrors.regNo = 'Registration number is required.';
+  } else if (!isValidRegNo(regNo)) {
     errors.push('Invalid registration number format. Expected format: SP21-BCS-042 (e.g. [Session][Year]-[Program]-[RollNo]).');
     fieldErrors.regNo = 'Invalid registration number format. Expected format: SP21-BCS-042.';
   }
