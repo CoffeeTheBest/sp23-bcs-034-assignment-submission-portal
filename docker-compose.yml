@@ -28,14 +28,34 @@ services:
     volumes:
       - sp23-bcs-034-agent-workspace:/home/jenkins/agent
     extra_hosts:
-      - "host.docker.internal:host-gateway"
+      - "host.docker.internal:172.30.0.10"
     cpus: 1.5
     mem_limit: 1g
     mem_reservation: 256m
 
+  report-receiver:
+    image: node:20-alpine
+    container_name: sp23-bcs-034-report-receiver
+    working_dir: /app
+    command: ["node", "receiver/server.js"]
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "5001"
+    volumes:
+      - ./:/app
+    cpus: 0.25
+    mem_limit: 256m
+    networks:
+      default:
+        ipv4_address: 172.30.0.10
+    restart: unless-stopped
+
 networks:
   default:
     name: sp23-bcs-034-jenkins-network
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
 
 volumes:
   sp23-bcs-034-jenkins-home:
