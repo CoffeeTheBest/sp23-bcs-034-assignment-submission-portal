@@ -131,7 +131,7 @@ async function main() {
 
   // Send to receiver if configured
   const receiverUrl = process.env.RECEIVER_URL || process.env.REPORT_RECEIVER_URL;
-  if (receiverUrl) {
+  if (receiverUrl && process.env.SEND_REPORT !== 'false') {
     await sendToReceiver(report, receiverUrl);
   }
 }

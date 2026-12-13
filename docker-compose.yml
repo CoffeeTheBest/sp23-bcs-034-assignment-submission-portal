@@ -1,0 +1,44 @@
+name: sp23-bcs-034-jenkins
+
+services:
+  controller:
+    image: jenkins/jenkins:lts-jdk17
+    container_name: sp23-bcs-034-jenkins-controller
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+      - "50000:50000"
+    volumes:
+      - sp23-bcs-034-jenkins-home:/var/jenkins_home
+    cpus: 2.0
+    mem_limit: 2g
+    mem_reservation: 512m
+
+  agent:
+    build:
+      context: .
+      dockerfile: jenkins/agent.Dockerfile
+    image: sp23-bcs-034-jenkins-agent:latest
+    container_name: sp23-bcs-034-jenkins-agent
+    restart: unless-stopped
+    depends_on:
+      - controller
+    environment:
+      JENKINS_AGENT_SSH_PUBKEY: ${JENKINS_AGENT_SSH_PUBKEY:-}
+    volumes:
+      - sp23-bcs-034-agent-workspace:/home/jenkins/agent
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    cpus: 1.5
+    mem_limit: 1g
+    mem_reservation: 256m
+
+networks:
+  default:
+    name: sp23-bcs-034-jenkins-network
+
+volumes:
+  sp23-bcs-034-jenkins-home:
+    name: sp23-bcs-034-jenkins-home
+  sp23-bcs-034-agent-workspace:
+    name: sp23-bcs-034-agent-workspace

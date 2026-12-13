@@ -8,7 +8,7 @@
     "dev": "node --watch src/server.js",
     "test": "jest --runInBand --json --outputFile=test-results.json",
     "test:watch": "jest --watch",
-    "receiver": "node receiver/server.js",
+    "receiver": "HOST=0.0.0.0 PORT=5001 node receiver/server.js",
     "receiver:tunnel": "node receiver/start-tunnel.js",
     "report:send": "node scripts/format-report.js",
     "report:email": "node scripts/send-email.js"

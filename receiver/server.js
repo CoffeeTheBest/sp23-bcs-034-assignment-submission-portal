@@ -2,7 +2,8 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const PORT = process.env.PORT || 5050;
+const PORT = process.env.PORT || 5001;
+const HOST = process.env.HOST || '0.0.0.0';
 const OUTPUT_FILE = path.join(__dirname, '..', 'test-report.json');
 
 const server = http.createServer((req, res) => {
@@ -134,7 +135,7 @@ const server = http.createServer((req, res) => {
   res.end(JSON.stringify({ error: 'Endpoint not found. Use POST /report' }));
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, HOST, () => {
   console.log(`\n============================================================`);
   console.log(`  Local CI Test Report Receiver running on:`);
   console.log(`  http://localhost:${PORT}`);
