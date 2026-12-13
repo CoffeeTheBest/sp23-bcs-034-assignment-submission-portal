@@ -1,0 +1,2 @@
+sp23-bcs-034-agent-workspace
+sp23-bcs-034-jenkins-home

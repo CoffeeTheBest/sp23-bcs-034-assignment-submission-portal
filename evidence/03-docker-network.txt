@@ -1,0 +1,1 @@
+sp23-bcs-034-jenkins-network	bridge

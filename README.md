@@ -146,3 +146,12 @@ The pipeline fails after report generation and delivery so failed tests produce 
 5. Restore the validation and push it. Record a successful corrected build and updated report.
 6. Archive screenshots of Jenkins history, console output, queue, Docker containers, agent node,
    agent workspace, Docker stats, and receiver dashboard/report.
+
+## Evidence
+
+Command outputs and live-state evidence are stored in [`evidence/`](./evidence/).
+
+- Jenkins: `http://localhost:8080`
+- Pipeline: `http://localhost:8080/job/sp23-bcs-034-assignment-pipeline/`
+- Agent node: `http://localhost:8080/computer/sp23-bcs-034-linux/`
+- Receiver: `http://localhost:5001/report`

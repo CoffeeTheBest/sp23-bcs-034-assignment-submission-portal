@@ -1,0 +1,63 @@
+{
+  "repository": "sp23-bcs-034/assignment-submission-portal",
+  "branch": "origin/main",
+  "commitSha": "25b9ea364ab74f546c0ecd889a23c9aa668dc869",
+  "pipelineRunId": "7",
+  "executionTimestamp": "2026-12-13T18:22:15.959Z",
+  "overallStatus": "PASSED",
+  "summary": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "tests": [
+    {
+      "name": "Assignment Submission Portal Tests Complete details and a valid submission URL: The submission is saved and appears in the submission list",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 48
+    },
+    {
+      "name": "Assignment Submission Portal Tests Missing registration number: The submission is rejected with a validation message",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 9
+    },
+    {
+      "name": "Assignment Submission Portal Tests Invalid submission URL: The submission is rejected and is not saved",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 19
+    },
+    {
+      "name": "Assignment Submission Portal Tests Missing student name or assignment title is rejected",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 5
+    },
+    {
+      "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Malformed registration number format is rejected",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 4
+    },
+    {
+      "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Invalid student name containing digits or symbols is rejected",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 4
+    },
+    {
+      "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Assignment title with insufficient characters is rejected",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 3
+    },
+    {
+      "name": "Assignment Submission Portal Tests Specific & True Field Validation Rules Submission URL with spaces or missing domain is rejected",
+      "result": "passed",
+      "failureMessage": null,
+      "durationMs": 2
+    }
+  ]
+}
