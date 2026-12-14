@@ -44,6 +44,11 @@ npm run receiver
 ```
 
 - Receiver: `http://localhost:5001/report`
+
+## Assignment report
+
+- PDF: [`DevOps_Assignment_3_SP23_BCS_034_Report.pdf`](./DevOps_Assignment_3_SP23_BCS_034_Report.pdf)
+- Editable DOCX: [`DevOps_Assignment_3_SP23_BCS_034_Report.docx`](./DevOps_Assignment_3_SP23_BCS_034_Report.docx)
 - Dashboard: `http://localhost:5001/`
 - Health: `http://localhost:5001/health`
 
